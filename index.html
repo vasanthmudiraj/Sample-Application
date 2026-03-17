@@ -1,0 +1,81 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPA Demo Application</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="icon" href="favicon.png" type="image/x-icon" />
+</head>
+
+<body style="background-image: url(https://images.unsplash.com/photo-1683871268982-a19153dbb35d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bGlicmFyeSUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D); background-repeat: no-repeat; background-size: cover;"></body>
+  <header class="app-header">
+    <div class="logo-container">
+      <img src="logo.png" class="logo" alt="Logo">
+      <h1>VIRTUAL BOOK HAVEN</h1>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><button onclick="showSection('home')">Dashboard</button></li>
+        <li><button onclick="showSection('about')">About Us</button></li>
+        <li><button onclick="showSection('profile')" id="profile-link" class="hidden">User Profile</button></li>
+        <li><button onclick="showSection('story-books')" id="story-books-link" class="hidden">Fiction Books</button></li>
+        <li><button onclick="showSection('educational-books')" id="educational-books-link" class="hidden">Study Books</button></li>
+        <li><button onclick="showSection('login')" id="login-link" class="visible">Login</button></li>
+        <li><button onclick="logout()" id="logout-link" class="hidden">Logout</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section id="home" class="content-section">
+      <h2>Welcome to our Home Page!!</h2>
+      <p>Browse and Explore a wide range of books and resources!!</p>
+    </section>
+
+    <section id="about" class="content-section hidden">
+      <h2>About</h2>
+      <p>This is a Digital Book Store.</p>
+      <p>Discover a vast collection of digital books, making reading easy and accessible anytime, anywhere.</p>
+    </section>
+
+    <section id="profile" class="content-section hidden">
+      <h2>Profile</h2>
+      <p><strong>Name:</strong> Demo User</p>
+      <p id="profile-email"><strong>Email:</strong> john@example.com</p>
+    </section>
+
+    <section id="story-books" class="content-section hidden">
+      <h2>Story Books</h2>
+      <p><strong>The Alchemist</strong> by Paulo Coelho - ₹106</p>
+      <p><strong>Agnes Sharp</strong> by Leonne Swann - ₹200</p>
+      <p><strong>Bluff</strong> by Danez Smith - ₹240</p>
+      <p><strong>Book of Kin</strong> by Darius Atefat-Peckham - ₹300</p>
+      <p><strong>Glorious Exploits</strong> by Ferdia Lennon - ₹400</p>
+    </section>
+
+    <section id="educational-books" class="content-section hidden">
+      <h2>Educational Books</h2>
+      <p><strong>Java Complete Reference</strong> - ₹500</p>
+      <p><strong>Linux Complete Reference</strong> - ₹1000</p>
+      <p><strong>Clean Code</strong> - ₹560</p>
+      <p><strong>PowerShell For SysAdmins</strong> - ₹600</p>
+      <p><strong>XML: In Easy Steps</strong> - ₹350</p>
+    </section>
+
+    <section id="login" class="content-section hidden">
+      <h2>Login</h2>
+      <form class="login-form" onsubmit="login(event)">
+        <label for="email">Email or Username:</label>
+        <input type="text" id="email" name="email" placeholder="Enter Email or Username" required />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter Password" required />
+
+        <button type="submit">Login</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
